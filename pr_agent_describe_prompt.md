@@ -1,1 +1,1 @@
-- 日本語を使用してください
+Please use Japanese for everything.
