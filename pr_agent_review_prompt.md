@@ -1,0 +1,1 @@
+Please use Japanese for everything.
